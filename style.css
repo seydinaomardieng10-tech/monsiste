@@ -1,0 +1,26 @@
+body {
+background-color: #ff3e0;
+font-family: Arial, sans-serif;
+text-align: center;
+padding: 0 16px;
+}
+h1 { color: #d84315; }
+nav { margin: 16px 0; }
+nav a {
+color: #d84315;
+margin: 0 10px;
+}
+.photo {
+width: 200px;
+height: 200px;
+object-fit: cover;
+border-radius: 50%;
+}
+button {
+background-color: #d84315;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 8px;
+cursor: pointer; 
+}
